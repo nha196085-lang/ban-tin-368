@@ -1,0 +1,264 @@
+1
+00:00:01,000 --> 00:00:02,010
+Xin chào quý vị.
+
+2
+00:00:02,810 --> 00:00:07,297
+Bản tin tối ngày 5 tháng 12 gồm những tin chính như sau.
+
+3
+00:00:09,800 --> 00:00:17,069
+Cơ quan Đại diện Thương mại Mỹ đã đề xuất mức thuế bổ sung tối đa 35% với hàng hóa Việt Nam,
+
+4
+00:00:17,069 --> 00:00:20,704
+theo kết luận sơ bộ của cuộc điều tra Mục 301.
+
+5
+00:00:21,485 --> 00:00:27,214
+Mức này có thể giảm còn 20% nếu hai nước đạt được hiệp định thương mại đối ứng.
+
+6
+00:00:27,913 --> 00:00:32,249
+Bộ Công Thương cho biết đây mới chỉ là đề xuất và chưa có hiệu lực.
+
+7
+00:00:32,937 --> 00:00:37,552
+Kết luận cuối cùng dự kiến có trước ngày 11 tháng 3 năm sau.
+
+8
+00:00:40,067 --> 00:00:42,958
+Lãi suất huy động tiếp tục phân hóa giữa các ngân hàng.
+
+9
+00:00:43,624 --> 00:00:49,503
+Nhiều ngân hàng duy trì mức từ 6 đến 7% mỗi năm ở các kỳ hạn trung và dài.
+
+10
+00:00:50,208 --> 00:00:51,953
+Ở kỳ hạn 12 tháng,
+
+11
+00:00:51,953 --> 00:00:56,997
+ba ngân hàng lớn có vốn Nhà nước cùng niêm yết 6,8%.
+
+12
+00:00:57,691 --> 00:01:01,279
+Một số ngân hàng số áp dụng chương trình cộng thêm,
+
+13
+00:01:01,279 --> 00:01:06,697
+đưa lãi suất thực nhận lên tới 9,1% mỗi năm nếu khách hàng đáp ứng điều kiện.
+
+14
+00:01:09,200 --> 00:01:11,285
+Trong tuần đầu tháng 12,
+
+15
+00:01:11,285 --> 00:01:17,019
+Ngân hàng Nhà nước giữ tỷ giá trung tâm ở mức 25.700 đồng một USD,
+
+16
+00:01:17,019 --> 00:01:19,712
+tăng 13 đồng so với tuần trước.
+
+17
+00:01:20,460 --> 00:01:25,713
+Giá bán USD tại các ngân hàng thương mại có lúc vượt 26.500 đồng,
+
+18
+00:01:25,713 --> 00:01:29,349
+rồi giảm trở lại trong phiên ngày 4 tháng 12.
+
+19
+00:01:30,081 --> 00:01:32,878
+Áp lực đến từ đồng USD thế giới,
+
+20
+00:01:32,878 --> 00:01:37,948
+đang ở mức cao nhất 21 tháng do kỳ vọng Fed tăng lãi suất.
+
+21
+00:01:40,433 --> 00:01:43,559
+Theo Bộ Tài chính, đến hết tháng 11,
+
+22
+00:01:43,559 --> 00:01:48,507
+cả nước đã giải ngân hơn 809.000 tỷ đồng vốn đầu tư công,
+
+23
+00:01:48,507 --> 00:01:51,545
+bằng 83,5% kế hoạch Thủ tướng giao.
+
+24
+00:01:52,299 --> 00:01:56,267
+Riêng tháng 11, số vốn giải ngân đạt gần 110.000 tỷ đồng,
+
+25
+00:01:56,267 --> 00:01:57,728
+gấp rưỡi tháng trước.
+
+26
+00:01:58,416 --> 00:02:01,833
+Vốn ngân sách địa phương đạt 91,8%,
+
+27
+00:02:01,833 --> 00:02:07,494
+trong khi vốn ngân sách trung ương mới đạt 66,8% kế hoạch.
+
+28
+00:02:10,000 --> 00:02:11,266
+Sau giai đoạn tăng nóng,
+
+29
+00:02:11,266 --> 00:02:14,272
+thị trường chung cư Hà Nội đang bước vào nhịp điều chỉnh.
+
+30
+00:02:14,966 --> 00:02:18,864
+Theo một công ty tư vấn bất động sản quốc tế,
+
+31
+00:02:18,864 --> 00:02:23,194
+giá chung cư tại Hà Nội đã giảm 9% so với quý hai,
+
+32
+00:02:23,194 --> 00:02:27,958
+Thành phố Hồ Chí Minh cũ giảm 11%, và Đà Nẵng giảm 15%.
+
+33
+00:02:28,761 --> 00:02:32,008
+Giá chào bán căn hộ thứ cấp cũng giảm từ đầu năm,
+
+34
+00:02:32,008 --> 00:02:34,593
+giúp người mua dần quay lại thị trường.
+
+35
+00:02:37,067 --> 00:02:43,565
+Sáng 5 tháng 12, giá vàng miếng SJC tăng 500.000 đồng mỗi lượng,
+
+36
+00:02:43,565 --> 00:02:48,846
+lên 134 triệu đồng mua vào và 138 triệu đồng bán ra.
+
+37
+00:02:49,583 --> 00:02:53,103
+Vàng thế giới tiến gần 3.800 USD một ounce,
+
+38
+00:02:53,103 --> 00:02:56,706
+sau khi báo cáo việc làm của Mỹ kém kỳ vọng.
+
+39
+00:02:57,416 --> 00:03:02,629
+Trên sàn chứng khoán, khối ngoại bán ròng 3.185 tỷ đồng trong tuần qua.
+
+40
+00:03:05,133 --> 00:03:10,328
+Báo cáo việc làm tháng 11 cho thấy kinh tế Mỹ bất ngờ mất 6.000 việc làm,
+
+41
+00:03:10,328 --> 00:03:13,956
+trong khi giới phân tích dự báo tăng khoảng 90.000.
+
+42
+00:03:14,704 --> 00:03:17,816
+Tuy vậy, tỷ lệ thất nghiệp lại giảm xuống 4%.
+
+43
+00:03:18,471 --> 00:03:20,017
+Theo các nhà giao dịch,
+
+44
+00:03:20,017 --> 00:03:25,595
+thị trường vẫn gần như chắc chắn Fed sẽ tăng lãi suất tại cuộc họp ngày 9 tháng 12.
+
+45
+00:03:26,327 --> 00:03:30,726
+Chỉ số Nasdaq giảm hơn 2% trong phiên giao dịch thứ Sáu.
+
+46
+00:03:33,200 --> 00:03:39,285
+Chỉ số quản trị mua hàng ngành sản xuất của Trung Quốc trong tháng 11 đạt 49,4 điểm,
+
+47
+00:03:39,285 --> 00:03:42,183
+nhích nhẹ nhưng vẫn dưới ngưỡng 50 điểm.
+
+48
+00:03:42,926 --> 00:03:46,792
+Chỉ số phi sản xuất giữ nguyên ở mức 49,7 điểm.
+
+49
+00:03:47,452 --> 00:03:48,961
+Theo số liệu chính thức,
+
+50
+00:03:48,961 --> 00:03:53,550
+đơn hàng mới và đơn hàng xuất khẩu mới cùng giảm tháng thứ hai liên tiếp.
+
+51
+00:03:56,067 --> 00:04:00,765
+Sau cuộc tham vấn trực tuyến ngày 4 tháng 12, đại diện Mỹ,
+
+52
+00:04:00,765 --> 00:04:02,709
+Liên minh châu Âu, NATO,
+
+53
+00:04:02,709 --> 00:04:06,678
+Ukraine và năm nước châu Âu đã ra tuyên bố chung.
+
+54
+00:04:07,437 --> 00:04:12,534
+Các bên cho biết đã sẵn sàng đàm phán hòa bình với Nga ở cấp đặc phái viên,
+
+55
+00:04:12,534 --> 00:04:14,370
+có sự tham gia của châu Âu.
+
+56
+00:04:15,107 --> 00:04:18,904
+Tuyên bố kêu gọi phía Nga sớm đồng ý thời điểm bắt đầu đàm phán.
+
+57
+00:04:21,400 --> 00:04:23,849
+Tại Diễn đàn Doha ở Qatar hôm nay,
+
+58
+00:04:23,849 --> 00:04:27,379
+nhiều lãnh đạo khu vực và quốc tế bày tỏ lo ngại,
+
+59
+00:04:27,379 --> 00:04:31,702
+vì cuộc chiến giữa Mỹ và Iran vẫn chưa có lối thoát rõ ràng.
+
+60
+00:04:32,489 --> 00:04:33,695
+Theo hãng tin AP,
+
+61
+00:04:33,695 --> 00:04:38,590
+các nhà hòa giải Qatar cho biết nỗ lực chấm dứt chiến sự đang bế tắc.
+
+62
+00:04:39,300 --> 00:04:43,591
+Các đại biểu cũng chỉ trích các cuộc không kích của Israel ở Gaza,
+
+63
+00:04:43,591 --> 00:04:46,517
+dù lệnh ngừng bắn đã có hiệu lực hơn một năm.
+
+64
+00:04:49,033 --> 00:04:51,796
+Cảm ơn quý vị đã theo dõi bản tin tối nay.
+
+65
+00:04:52,456 --> 00:04:57,408
+Xin hãy đăng ký kênh và bật thông báo để không bỏ lỡ các bản tin tiếp theo.
+
+66
+00:04:58,107 --> 00:05:00,150
+Hẹn gặp lại quý vị vào sáng mai.
+
