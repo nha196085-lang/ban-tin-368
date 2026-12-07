@@ -1,0 +1,264 @@
+1
+00:00:01,000 --> 00:00:02,010
+Xin chào quý vị.
+
+2
+00:00:02,810 --> 00:00:07,216
+Bản tin tối ngày 7 tháng 12 gồm những tin chính như sau.
+
+3
+00:00:09,700 --> 00:00:15,853
+Thủ tướng Lê Minh Hưng ký Nghị quyết 418 về phiên họp Chính phủ thường kỳ tháng 11.
+
+4
+00:00:16,552 --> 00:00:20,986
+Chỉ số sản xuất công nghiệp tháng 11 tăng 18,5%,
+
+5
+00:00:20,986 --> 00:00:23,665
+tính chung 11 tháng tăng 13%.
+
+6
+00:00:24,353 --> 00:00:29,559
+Chỉ số giá tiêu dùng bình quân 11 tháng tăng khoảng 4,4 đến 4,5%,
+
+7
+00:00:29,559 --> 00:00:31,721
+trong ngưỡng Quốc hội giao.
+
+8
+00:00:32,426 --> 00:00:37,526
+Chính phủ nhận định việc đạt mục tiêu tăng trưởng hai con số đang chịu áp lực lớn.
+
+9
+00:00:40,000 --> 00:00:40,741
+Tại quầy,
+
+10
+00:00:40,741 --> 00:00:46,508
+ba ngân hàng lớn niêm yết lãi suất kỳ hạn 12 tháng ở mức 5,4% một năm.
+
+11
+00:00:47,213 --> 00:00:49,036
+Với tiền gửi trực tuyến,
+
+12
+00:00:49,036 --> 00:00:53,594
+một số ngân hàng áp dụng mức 7% một năm cho kỳ hạn 12 tháng.
+
+13
+00:00:54,304 --> 00:00:58,782
+Mức cao nhất trong nhóm ngân hàng lớn là 7,1% một năm,
+
+14
+00:00:58,782 --> 00:01:00,441
+cho kỳ hạn 18 tháng.
+
+15
+00:01:01,135 --> 00:01:04,920
+Lãi suất vay mua nhà được chào từ 5,8% một năm.
+
+16
+00:01:05,580 --> 00:01:09,132
+Giá đô la tại các ngân hàng vẫn trên 26.000 đồng.
+
+17
+00:01:11,633 --> 00:01:18,099
+Nhiều biệt thự ở Thành phố Hồ Chí Minh giảm giá từ vài tỷ đến hàng chục tỷ đồng nhưng vẫn khó bán.
+
+18
+00:01:18,825 --> 00:01:23,074
+Áp lực lãi vay và dòng tiền yếu khiến thị trường thứ cấp phục hồi chậm.
+
+19
+00:01:23,762 --> 00:01:26,711
+Hà Nội đặt hạn xử lý các dự án chậm triển khai.
+
+20
+00:01:27,377 --> 00:01:28,924
+Trên sàn chứng khoán,
+
+21
+00:01:28,924 --> 00:01:34,151
+nhóm cổ phiếu bất động sản chịu áp lực bán trong phiên ngày 7 tháng 12.
+
+22
+00:01:36,633 --> 00:01:38,353
+Đến hết tháng 11,
+
+23
+00:01:38,353 --> 00:01:43,511
+giải ngân vốn đầu tư công đạt 809,39 nghìn tỷ đồng,
+
+24
+00:01:43,511 --> 00:01:45,533
+bằng 83,5% kế hoạch.
+
+25
+00:01:46,238 --> 00:01:50,711
+Vốn ngân sách địa phương đạt 91,8% kế hoạch,
+
+26
+00:01:50,711 --> 00:01:53,659
+còn vốn trung ương đạt 66,8%.
+
+27
+00:01:54,341 --> 00:01:59,984
+Chính phủ yêu cầu phấn đấu giải ngân 100% kế hoạch năm 2026.
+
+28
+00:02:00,655 --> 00:02:05,561
+Cần Thơ mới giải ngân hơn 69%, thấp hơn bình quân cả nước,
+
+29
+00:02:05,561 --> 00:02:08,690
+còn hơn 8.100 tỷ đồng phải giải ngân.
+
+30
+00:02:11,200 --> 00:02:14,335
+Fed bắt đầu cuộc họp chính sách hai ngày từ ngày mai.
+
+31
+00:02:15,001 --> 00:02:22,183
+Giới đầu tư gần như chắc chắn kỳ vọng Fed tăng lãi suất thêm 0,25 điểm phần trăm,
+
+32
+00:02:22,183 --> 00:02:23,956
+lên mức 4 đến 4,25%.
+
+33
+00:02:24,682 --> 00:02:28,889
+Số việc làm phi nông nghiệp của Mỹ tháng 11 giảm 6.000,
+
+34
+00:02:28,889 --> 00:02:30,954
+tỷ lệ thất nghiệp ở mức 4%.
+
+35
+00:02:31,659 --> 00:02:36,201
+Lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm đang quanh mức 5%.
+
+36
+00:02:38,700 --> 00:02:44,416
+Thuế mới theo Mục 301 với 14 đối tác dựa trên cơ sở pháp lý vững hơn.
+
+37
+00:02:45,110 --> 00:02:45,685
+Trước đó,
+
+38
+00:02:45,685 --> 00:02:48,941
+Tòa án Tối cao Mỹ đã bác bỏ các loại thuế khẩn cấp.
+
+39
+00:02:49,623 --> 00:02:56,973
+Tổng thống Trump nhắc lại cảnh báo mức thuế từ 100 đến 300% với công ty không xây nhà máy tại Mỹ.
+
+40
+00:02:57,694 --> 00:03:03,374
+Bộ trưởng Thương mại Úc cho rằng cử tri Mỹ đã bác bỏ thuế quan trong bầu cử giữa kỳ.
+
+41
+00:03:05,867 --> 00:03:08,679
+Theo khảo sát của 29 nhà kinh tế,
+
+42
+00:03:08,679 --> 00:03:14,390
+xuất khẩu của Trung Quốc tháng 11 có thể tăng 30,5% so với cùng kỳ.
+
+43
+00:03:15,116 --> 00:03:19,849
+Mức này chậm hơn tháng 10, khi xuất khẩu tăng 35,2%.
+
+44
+00:03:20,509 --> 00:03:25,392
+Thặng dư thương mại tháng 11 dự báo đạt 122 tỷ đô la Mỹ.
+
+45
+00:03:26,069 --> 00:03:29,237
+Nhu cầu phần cứng trí tuệ nhân tạo hỗ trợ xuất khẩu,
+
+46
+00:03:29,237 --> 00:03:32,467
+nhưng điều kiện sản xuất suy yếu hai tháng liên tiếp.
+
+47
+00:03:34,967 --> 00:03:39,971
+Phía Ukraine cho biết phòng không bắn hạ 88 máy bay không người lái của Nga trong đêm.
+
+48
+00:03:40,670 --> 00:03:42,104
+Tại thành phố Izium,
+
+49
+00:03:42,104 --> 00:03:46,836
+một vụ không kích làm hai phụ nữ thiệt mạng và ba người bị thương.
+
+50
+00:03:47,541 --> 00:03:52,514
+Tổng thống Zelensky kêu gọi Mỹ thay đổi cách tiếp cận và tăng trừng phạt Nga.
+
+51
+00:03:53,202 --> 00:03:58,577
+Văn phòng ông Putin cho biết sẽ không có vòng đàm phán mới về Ukraine trước cuối năm.
+
+52
+00:04:01,067 --> 00:04:04,482
+Ông Gadi Eisenkot, thủ lĩnh đối lập Israel,
+
+53
+00:04:04,482 --> 00:04:08,850
+thông báo đã lập chính phủ để thay Thủ tướng Netanyahu.
+
+54
+00:04:09,555 --> 00:04:12,817
+Cuộc bỏ phiếu tín nhiệm dự kiến diễn ra trong vòng một tuần.
+
+55
+00:04:13,488 --> 00:04:17,542
+Ả Rập Xê Út xác nhận tòa nhà chọc trời ở Riyadh bị tấn công,
+
+56
+00:04:17,542 --> 00:04:20,380
+được cho là do lực lượng Houthi thực hiện.
+
+57
+00:04:21,112 --> 00:04:25,947
+Mỹ cho biết đã vô hiệu hóa một tàu chở dầu cố vượt lệnh phong tỏa Iran.
+
+58
+00:04:28,433 --> 00:04:29,297
+Cuối tháng 11,
+
+59
+00:04:29,297 --> 00:04:34,911
+Thủ tướng cho biết Việt Nam và Mỹ đã cơ bản kết thúc đàm phán hiệp định thương mại đối ứng.
+
+60
+00:04:35,643 --> 00:04:40,554
+Một công ty quản lý quỹ dự báo đàm phán có thể hoàn tất vào giữa tháng 12.
+
+61
+00:04:41,253 --> 00:04:45,143
+Việt Nam muốn đưa mức thuế hàng vào Mỹ về mức trung bình châu Á.
+
+62
+00:04:45,825 --> 00:04:46,931
+Ngày 7 tháng 12,
+
+63
+00:04:46,931 --> 00:04:51,974
+Chủ tịch Quốc hội Trần Thanh Mẫn hội đàm với Chủ tịch Quốc hội Singapore.
+
+64
+00:04:54,467 --> 00:04:56,893
+Đó là những tin chính trong bản tin tối nay.
+
+65
+00:04:57,548 --> 00:05:02,465
+Xin quý vị đăng ký kênh và bật thông báo để không bỏ lỡ bản tin tiếp theo.
+
+66
+00:05:03,164 --> 00:05:05,207
+Hẹn gặp lại quý vị vào sáng mai.
+
