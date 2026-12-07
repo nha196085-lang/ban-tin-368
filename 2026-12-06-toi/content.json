@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-06",
+  "edition": "tối",
+  "intro": {
+    "script": "Xin chào quý vị. Bản tin tối ngày 6 tháng 12 gồm những tin chính như sau.",
+    "spoken": "Xin chào quý vị. Bản tin tối ngày mùng sáu tháng mười hai, gồm những tin chính như sau.",
+    "headlines": [
+      "Chính sách mới có hiệu lực tháng 12",
+      "Tỷ giá hạ nhiệt, lãi suất phân hóa",
+      "Bất động sản: thanh khoản suy giảm",
+      "Giải ngân đầu tư công 11 tháng",
+      "Fed họp 8–9/12, kỳ vọng tăng lãi suất",
+      "Mỹ đề xuất thuế mới với 14 đối tác",
+      "Trung Quốc: mục tiêu tăng trưởng 2026",
+      "Nga – Ukraine: tấn công ban đêm",
+      "Trung Đông: Gaza, Israel, Yemen",
+      "Thuế Mỹ với hàng Việt: tối đa 35%"
+    ]
+  },
+  "stories": [
+    {
+      "tag": "VĨ MÔ",
+      "title": "Nhiều chính sách mới có hiệu lực trong tháng 12",
+      "bullets": [
+        "Nghị định 393: miễn giấy phép lao động từ 5/12",
+        "Nghị định 386: thu hút chuyên gia, tài năng trẻ",
+        "Thông tư 158: bỏ thanh toán tiền nghỉ phép từ 15/12"
+      ],
+      "script": "Nhiều chính sách mới có hiệu lực trong tháng 12. Từ ngày 5 tháng 12, Nghị định 393 miễn giấy phép lao động cho một số nhóm người nước ngoài. Nghị định 386 tạo cơ chế thu hút chuyên gia và tài năng trẻ, có hiệu lực từ ngày 1 tháng 12. Từ ngày 15 tháng 12, Thông tư 158 bãi bỏ chế độ thanh toán tiền nghỉ phép của cán bộ, công chức.",
+      "spoken": "Nhiều chính sách mới có hiệu lực trong tháng mười hai. Từ ngày mùng năm tháng mười hai, Nghị định ba trăm chín mươi ba miễn giấy phép lao động, cho một số nhóm người nước ngoài. Nghị định ba trăm tám mươi sáu tạo cơ chế thu hút chuyên gia và tài năng trẻ, có hiệu lực từ ngày mùng một tháng mười hai. Từ ngày mười lăm tháng mười hai, Thông tư một trăm năm mươi tám bãi bỏ chế độ thanh toán tiền nghỉ phép, của cán bộ, công chức.",
+      "sources": [
+        {"name": "Vietstock", "url": "https://vietstock.vn/2026/12/nhung-chinh-sach-moi-ve-kinh-te-xa-hoi-co-hieu-luc-tu-thang-122026-761-1519842.htm"}
+      ]
+    },
+    {
+      "tag": "TIỀN TỆ",
+      "title": "Tỷ giá hạ nhiệt, lãi suất huy động phân hóa",
+      "bullets": [
+        "Tỷ giá trung tâm giữ ở 25.700 đồng/USD",
+        "Giá USD ngân hàng hạ về quanh 26.300 đồng",
+        "Lãi suất huy động nhiều nơi ở mức 6–7%/năm"
+      ],
+      "script": "Sáng nay, Ngân hàng Nhà nước giữ tỷ giá trung tâm ở mức 25.700 đồng đổi một đô la Mỹ. Giá đô la tại các ngân hàng hạ nhiệt về quanh 26.300 đồng, sau khi vượt 26.500 đồng trong tuần. Về lãi suất, huy động phân hóa rõ, nhiều ngân hàng duy trì mức 6 đến 7% một năm. Lãi suất vay thế chấp thấp nhất khoảng 5,99% một năm tại một số ngân hàng tư nhân.",
+      "spoken": "Sáng nay, Ngân hàng Nhà nước giữ tỷ giá trung tâm, ở mức hai mươi lăm nghìn bảy trăm đồng đổi một đô la Mỹ. Giá đô la tại các ngân hàng hạ nhiệt về quanh hai mươi sáu nghìn ba trăm đồng, sau khi vượt hai mươi sáu nghìn năm trăm đồng trong tuần. Về lãi suất, huy động phân hóa rõ, nhiều ngân hàng duy trì mức từ sáu đến bảy phần trăm một năm. Lãi suất vay thế chấp thấp nhất khoảng năm phẩy chín chín phần trăm một năm, tại một số ngân hàng tư nhân.",
+      "sources": [
+        {"name": "Báo Quân đội Nhân dân", "url": "https://www.qdnd.vn/kinh-te/tin-tuc/ty-gia-usd-hom-nay-6-12-dong-usd-noi-dai-chuoi-tang-gia-sau-tuan-lien-tiep-1067547"},
+        {"name": "Báo Văn Hóa", "url": "https://vietnam.vn/ti-gia-usd-hom-nay-6-12-2026-dong-usd-tang-tuan-thu-sau-lien-tiep"},
+        {"name": "Index.vn", "url": "https://index.vn/tin-tuc/lai-suat-ngay-hom-nay-6-12-2026-tien-gui-truc-tuyen-cham-7-lai-suat-cho-vay-tu-5-99"}
+      ]
+    },
+    {
+      "tag": "BẤT ĐỘNG SẢN",
+      "title": "Hà Nội tháo vướng 38 dự án, nhiều dự án giảm giá",
+      "bullets": [
+        "Thanh khoản suy giảm, người mua thận trọng",
+        "Hà Nội: tháo gỡ vướng mắc 38 dự án trong tháng 12",
+        "Nhiều dự án tại TP.HCM đã giảm giá",
+        "VARS: quý 4 có thể đạt 25.000 giao dịch"
+      ],
+      "script": "Thanh khoản thị trường bất động sản suy giảm, người mua ngày càng thận trọng. Hà Nội tập trung tháo gỡ vướng mắc cho 38 dự án trong tháng 12. Tại Thành phố Hồ Chí Minh, nhiều dự án bất động sản đã giảm giá. Một đơn vị nghiên cứu dự báo giao dịch quý 4 có thể đạt 25.000 sản phẩm, gấp đôi quý 3.",
+      "spoken": "Thanh khoản thị trường bất động sản suy giảm, người mua ngày càng thận trọng. Hà Nội tập trung tháo gỡ vướng mắc, cho ba mươi tám dự án trong tháng mười hai. Tại Thành phố Hồ Chí Minh, nhiều dự án bất động sản đã giảm giá. Một đơn vị nghiên cứu dự báo giao dịch quý bốn, có thể đạt hai mươi lăm nghìn sản phẩm, gấp đôi quý ba.",
+      "sources": [
+        {"name": "Hànộimới (bản tin Nhà đất và đầu tư 06/12)", "url": "https://hanoionline.vn/ban-tin-nha-dat-va-dau-tu-06-12-2026-246261206192004116.htm"},
+        {"name": "Báo Hải Phòng", "url": "https://baohaiphong.vn/gia-nha-cuoi-nam-2026-se-tang-tiep-hay-bat-dau-ha-nhiet-560175.html"}
+      ]
+    },
+    {
+      "tag": "ĐẦU TƯ CÔNG",
+      "title": "Giải ngân đầu tư công 11 tháng đạt 77,4% kế hoạch",
+      "bullets": [
+        "11 tháng: thực hiện 77,4% kế hoạch vốn đầu tư công",
+        "Vốn địa phương quản lý: 783.500 tỷ đồng, tăng 23,1%",
+        "Long Thành: chủ đầu tư đề nghị lùi khai thác giai đoạn 1"
+      ],
+      "script": "Tính chung 11 tháng, tỷ lệ thực hiện kế hoạch vốn đầu tư công đạt 77,4%. Vốn do địa phương quản lý ước đạt 783.500 tỷ đồng, tăng 23,1%. Với sân bay Long Thành, chủ đầu tư cho biết không thể hoàn thành toàn bộ dự án thành phần 3 trong năm 2026. Chủ đầu tư đề nghị lùi khai thác chính thức giai đoạn 1 sang giai đoạn 2027 đến 2028, thay vì ngày 24 tháng 12.",
+      "spoken": "Tính chung mười một tháng, tỷ lệ thực hiện kế hoạch vốn đầu tư công, đạt bảy mươi bảy phẩy bốn phần trăm. Vốn do địa phương quản lý, ước đạt bảy trăm tám mươi ba nghìn năm trăm tỷ đồng, tăng hai mươi ba phẩy một phần trăm. Với sân bay Long Thành, chủ đầu tư cho biết không thể hoàn thành toàn bộ dự án thành phần ba, trong năm hai nghìn không trăm hai mươi sáu. Chủ đầu tư đề nghị lùi khai thác chính thức giai đoạn một, sang giai đoạn hai nghìn không trăm hai mươi bảy đến hai nghìn không trăm hai mươi tám, thay vì ngày hai mươi bốn tháng mười hai.",
+      "sources": [
+        {"name": "Báo Hànộimới (qua Vietnam.vn)", "url": "https://vietnam.vn/tin-tuc-dac-biet-tren-bao-hanoimoi-ngay-6-12-2026"},
+        {"name": "VietnamPlus", "url": "https://www.vietnamplus.vn/bo-xay-dung-yeu-cau-bao-cao-tien-do-du-an-thanh-phan-san-bay-long-thanh-post1152459.vnp"}
+      ]
+    },
+    {
+      "tag": "THẾ GIỚI",
+      "title": "Fed họp 8–9/12, thị trường kỳ vọng tăng lãi suất",
+      "bullets": [
+        "Fed họp chính sách ngày 8 và 9 tháng 12",
+        "Kỳ vọng tăng 0,25 điểm %, lên 4–4,25%",
+        "Công bố rạng sáng 10/12 giờ Việt Nam"
+      ],
+      "script": "Fed họp chính sách vào ngày 8 và 9 tháng 12. Thị trường gần như chắc chắn kỳ vọng Fed tăng lãi suất thêm 0,25 điểm phần trăm, lên mức 4 đến 4,25%. Quyết định sẽ được công bố vào rạng sáng ngày 10 tháng 12 theo giờ Việt Nam. Chủ tịch Kevin Warsh họp báo ngay sau đó, và Fed sẽ công bố dự báo lãi suất mới.",
+      "spoken": "Phét họp chính sách vào ngày tám và chín tháng mười hai. Thị trường gần như chắc chắn kỳ vọng Phét tăng lãi suất thêm không phẩy hai mươi lăm điểm phần trăm, lên mức bốn đến bốn phẩy hai mươi lăm phần trăm. Quyết định sẽ được công bố vào rạng sáng ngày mười tháng mười hai, theo giờ Việt Nam. Chủ tịch Kê vin Oa sơ họp báo ngay sau đó, và Phét sẽ công bố dự báo lãi suất mới.",
+      "sources": [
+        {"name": "QUE.com", "url": "https://que.com/fed-week-is-here-a-rate-hike-is-all-but-certain-and-the-dot-plot-not-the-hike-will-decide-the-year-end-rally/"},
+        {"name": "Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/06/fed-expected-raise-rates-december-2026"},
+        {"name": "Regards of Wall Street", "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"}
+      ]
+    },
+    {
+      "tag": "MỸ",
+      "title": "Mỹ đề xuất thuế mới với 14 đối tác thương mại",
+      "bullets": [
+        "USTR đề xuất thuế Mục 301 với 14 đối tác",
+        "Gồm Trung Quốc, EU, Nhật Bản, Ấn Độ",
+        "Ông Trump cảnh báo thuế tới 300% với công ty không xây nhà máy"
+      ],
+      "script": "Ngày 25 tháng 11, Đại diện Thương mại Mỹ đề xuất áp thuế mới theo Mục 301 với 14 đối tác. Các đối tác này gồm Trung Quốc, Liên minh châu Âu, Nhật Bản và Ấn Độ. Phía Mỹ cho rằng trợ cấp công nghiệp đã gây dư thừa công suất sản xuất. Ngày 4 tháng 12, Tổng thống Trump cảnh báo mức thuế lên đến 300% với công ty không xây nhà máy tại Mỹ.",
+      "spoken": "Ngày hai mươi lăm tháng mười một, Đại diện Thương mại Mỹ đề xuất áp thuế mới theo Mục ba trăm linh một, với mười bốn đối tác. Các đối tác này gồm Trung Quốc, Liên minh châu Âu, Nhật Bản và Ấn Độ. Phía Mỹ cho rằng trợ cấp công nghiệp đã gây dư thừa công suất sản xuất. Ngày mùng bốn tháng mười hai, Tổng thống Trăm cảnh báo mức thuế lên đến ba trăm phần trăm, với công ty không xây nhà máy tại Mỹ.",
+      "sources": [
+        {"name": "USTR", "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action"},
+        {"name": "SBS News", "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879012"}
+      ]
+    },
+    {
+      "tag": "TRUNG QUỐC",
+      "title": "Trung Quốc khẳng định đạt mục tiêu kinh tế 2026",
+      "bullets": [
+        "Thủ tướng Lý Cường: tự tin đạt mục tiêu năm 2026",
+        "Mở rộng nhu cầu trong nước, thúc đẩy đầu tư tư nhân",
+        "Tăng trưởng quý 3 đạt 4,5%, lợi suất 10 năm thấp kỷ lục"
+      ],
+      "script": "Ngày 2 tháng 12, Thủ tướng Lý Cường nói Trung Quốc tự tin đạt mục tiêu kinh tế năm 2026. Ông cho biết sẽ mở rộng nhu cầu trong nước và thúc đẩy đầu tư tư nhân. Theo một tổ chức nghiên cứu, tăng trưởng quý 3 đạt 4,5%, nhưng tiêu dùng yếu và giảm phát vẫn là thách thức. Lợi suất trái phiếu chính phủ kỳ hạn 10 năm xuống mức thấp kỷ lục khoảng 1,6%.",
+      "spoken": "Ngày mùng hai tháng mười hai, Thủ tướng Lý Cường nói Trung Quốc tự tin đạt mục tiêu kinh tế năm hai nghìn không trăm hai mươi sáu. Ông cho biết sẽ mở rộng nhu cầu trong nước và thúc đẩy đầu tư của khu vực tư nhân. Theo một tổ chức nghiên cứu, tăng trưởng quý ba đạt bốn phẩy năm phần trăm, nhưng tiêu dùng yếu và giảm phát vẫn là thách thức. Lợi suất trái phiếu chính phủ kỳ hạn mười năm, xuống mức thấp kỷ lục khoảng một phẩy sáu phần trăm.",
+      "sources": [
+        {"name": "Yahoo Finance (Reuters)", "url": "https://finance.yahoo.com/economy/policy/articles/china-confident-achieving-2026-economic-113513965.html"},
+        {"name": "BBVA Research", "url": "https://www.bbvaresearch.com/en/publicaciones/china-economic-outlook-december-2026/"}
+      ]
+    },
+    {
+      "tag": "NGA – UKRAINE",
+      "title": "Nga tiếp tục tấn công bằng máy bay không người lái",
+      "bullets": [
+        "Không quân Ukraine: Nga phóng 127 UAV trong đêm",
+        "Zaporizhzhia: ít nhất 23 người bị thương",
+        "Giám đốc CIA: Nga khó kết thúc chiến sự trước mùa xuân"
+      ],
+      "script": "Theo Không quân Ukraine, đêm qua Nga phóng 127 máy bay không người lái, gồm 54 chiếc phản lực. Tại Zaporizhzhia, chính quyền khu vực cho biết ít nhất 23 người bị thương, gồm bốn trẻ em. Giám đốc Cơ quan Tình báo Trung ương Mỹ cho rằng Nga khó chấm dứt xung đột trước mùa xuân. Ông nói ông Putin có thể chuyển sang ngoại giao nếu chiến dịch mùa đông thất bại.",
+      "spoken": "Theo Không quân U crai na, đêm qua Nga phóng một trăm hai mươi bảy máy bay không người lái, gồm năm mươi bốn chiếc phản lực. Tại Da pô rít gia, chính quyền khu vực cho biết ít nhất hai mươi ba người bị thương, gồm bốn trẻ em. Giám đốc Cơ quan Tình báo Trung ương Mỹ cho rằng Nga khó kết thúc chiến sự, trước mùa xuân. Ông nói ông Pu tin có thể chuyển sang ngoại giao, nếu chiến dịch mùa đông thất bại.",
+      "sources": [
+        {"name": "The Kyiv Independent", "url": "https://kyivindependent.com/"},
+        {"name": "RBC-Ukraine", "url": "https://newsukraine.rbc.ua/war-in-ukraine"},
+        {"name": "Newsy Today", "url": "https://www.newsy-today.com/russia-ukraine-war-latest-news-december-6-overnight-strikes/"}
+      ]
+    },
+    {
+      "tag": "TRUNG ĐÔNG",
+      "title": "Israel nói đã tấn công thủ lĩnh cánh quân sự Hamas",
+      "bullets": [
+        "Israel: không kích ở Gaza nhắm vào thủ lĩnh quân sự Hamas",
+        "Hamas xác nhận thủ lĩnh thiệt mạng",
+        "Houthi cách Aden khoảng 60 km, theo đặc phái viên LHQ"
+      ],
+      "script": "Israel cho biết cuộc không kích ở Gaza nhắm vào người đứng đầu cánh quân sự Hamas. Một quan chức Hamas sau đó xác nhận người này đã thiệt mạng. Tại Israel, thủ lĩnh đối lập Gadi Eisenkot có hạn đến nửa đêm để báo cáo khả năng lập chính phủ. Tại Yemen, đặc phái viên Liên Hợp Quốc cho biết lực lượng Houthi đang cách Aden khoảng 60 kilômét.",
+      "spoken": "I xra en cho biết cuộc không kích ở Ga da, nhắm vào người đứng đầu cánh quân sự Ha mát. Một quan chức Ha mát sau đó xác nhận người này đã thiệt mạng. Tại I xra en, thủ lĩnh đối lập Ga đi Ai xen cót có hạn đến nửa đêm, để báo cáo khả năng lập chính phủ. Tại Y ê men, đặc phái viên Liên Hợp Quốc cho biết lực lượng Hu thi đang cách A đen khoảng sáu mươi ki lô mét.",
+      "sources": [
+        {"name": "AP (qua News4Jax)", "url": "https://www.news4jax.com/news/world/2026/12/06/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/"},
+        {"name": "France 24", "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"}
+      ]
+    },
+    {
+      "tag": "VIỆT NAM",
+      "title": "Thuế Mỹ với hàng Việt: đề xuất tối đa 35%, có thể xuống 20%",
+      "bullets": [
+        "USTR đề xuất thuế bổ sung tối đa 35%",
+        "Có thể giảm còn 20% nếu hai nước ký hiệp định",
+        "Mới là đề xuất, chưa có hiệu lực"
+      ],
+      "script": "Cơ quan Đại diện Thương mại Mỹ đề xuất mức thuế bổ sung tối đa 35% với hàng hóa Việt Nam. Mức này có thể giảm còn 20% nếu hai nước đạt hiệp định thương mại đối ứng. Bộ Công Thương cho biết đây mới là đề xuất, chưa có hiệu lực. Thủ tướng nói mức thuế áp dụng sẽ thấp hơn nhiều so với ngưỡng 35%.",
+      "spoken": "Cơ quan Đại diện Thương mại Mỹ đề xuất mức thuế bổ sung tối đa ba mươi lăm phần trăm, với hàng hóa Việt Nam. Mức này có thể giảm còn hai mươi phần trăm, nếu hai nước đạt hiệp định thương mại đối ứng. Bộ Công Thương cho biết đây mới là đề xuất, chưa có hiệu lực. Thủ tướng nói mức thuế áp dụng sẽ thấp hơn nhiều, so với ngưỡng ba mươi lăm phần trăm.",
+      "sources": [
+        {"name": "VnExpress", "url": "https://vnexpress.net/thu-tuong-thue-my-ap-voi-viet-nam-se-thap-hon-nhieu-muc-35-5149602.html"},
+        {"name": "Vietnam.vn (Bộ Công Thương)", "url": "https://www.vietnam.vn/viet-nam-chu-dong-cai-cach-thuc-day-dam-phan-thuong-mai-voi-my"},
+        {"name": "Báo Đầu tư", "url": "https://vietnam.vn/giu-da-tang-truong-thuong-mai-viet-my"}
+      ]
+    }
+  ],
+  "outro": {
+    "script": "Đó là những tin chính trong bản tin tối nay. Xin quý vị đăng ký kênh và bật thông báo để không bỏ lỡ bản tin tiếp theo. Hẹn gặp lại quý vị vào sáng mai.",
+    "spoken": "Đó là những tin chính trong bản tin tối nay. Xin quý vị đăng ký kênh và bật thông báo, để không bỏ lỡ bản tin tiếp theo. Hẹn gặp lại quý vị vào sáng mai."
+  },
+  "thumb": {
+    "line1": "FED HỌP 9/12",
+    "line2": "THUẾ MỸ 35%",
+    "sub": "Tỷ giá · Fed · Thuế Mỹ · Trung Đông"
+  }
+}

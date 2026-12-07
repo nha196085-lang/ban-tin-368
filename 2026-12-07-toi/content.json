@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-07",
+  "edition": "tối",
+  "intro": {
+    "script": "Xin chào quý vị. Bản tin tối ngày 7 tháng 12 gồm những tin chính như sau. Thứ nhất là Chính phủ họp tháng 11, công nghiệp tăng 18,5%. Thứ hai là Lãi suất tiền gửi 12 tháng từ 5,4 đến 7%. Thứ ba là Biệt thự giảm giá vẫn khó bán. Thứ tư là Giải ngân đầu tư công đạt 83,5% kế hoạch. Thứ năm là Fed họp từ ngày mai, thị trường kỳ vọng tăng lãi suất. Thứ sáu là Thuế Mỹ theo Mục 301 và cảnh báo thuế 300%. Thứ bảy là Trung Quốc dự báo xuất khẩu tháng 11 tăng 30%. Thứ tám là Nga và Ukraine chưa có vòng đàm phán mới. Thứ chín là Israel, ông Eisenkot lập chính phủ. Thứ mười là Đàm phán thương mại Việt Nam và Mỹ sắp hoàn tất.",
+    "spoken": "Xin chào quý vị. Bản tin tối ngày mùng bảy tháng mười hai, gồm những tin chính như sau. Thứ nhất là chính phủ họp tháng mười một, công nghiệp tăng mười tám phẩy năm phần trăm. Thứ hai là lãi suất tiền gửi mười hai tháng, từ năm phẩy bốn đến bảy phần trăm. Thứ ba là biệt thự giảm giá vẫn khó bán. Thứ tư là giải ngân đầu tư công đạt tám mươi ba phẩy năm phần trăm kế hoạch. Thứ năm là phét họp từ ngày mai, thị trường kỳ vọng tăng lãi suất. Thứ sáu là thuế Mỹ theo Mục ba trăm linh một, và cảnh báo thuế ba trăm phần trăm. Thứ bảy là trung Quốc dự báo xuất khẩu tháng mười một tăng ba mươi phần trăm. Thứ tám là nga và U crai na chưa có vòng đàm phán mới. Thứ chín là i xra en, ông Ai xen cót lập chính phủ. Thứ mười là đàm phán thương mại Việt Nam và Mỹ sắp hoàn tất.",
+    "headlines": [
+      "Chính phủ họp tháng 11, công nghiệp +18,5%",
+      "Lãi suất 12 tháng: 5,4% đến 7%",
+      "Biệt thự giảm giá vẫn khó bán",
+      "Giải ngân đầu tư công đạt 83,5%",
+      "Fed họp từ mai, kỳ vọng tăng lãi suất",
+      "Thuế Mỹ: Mục 301 và cảnh báo thuế 300%",
+      "Trung Quốc: dự báo xuất khẩu tăng 30%",
+      "Nga – Ukraine: chưa có vòng đàm phán mới",
+      "Israel: ông Eisenkot lập chính phủ",
+      "Việt – Mỹ: đàm phán thương mại sắp xong"
+    ]
+  },
+  "stories": [
+    {
+      "tag": "VĨ MÔ",
+      "title": "Chính phủ họp tháng 11: công nghiệp tăng 18,5%",
+      "bullets": [
+        "Nghị quyết 418/NQ-CP về phiên họp Chính phủ tháng 11",
+        "Sản xuất công nghiệp tháng 11 tăng 18,5%",
+        "CPI 11 tháng tăng khoảng 4,4–4,5%",
+        "Mục tiêu tăng trưởng hai con số chịu áp lực lớn"
+      ],
+      "script": "Thủ tướng Lê Minh Hưng ký Nghị quyết 418 về phiên họp Chính phủ thường kỳ tháng 11. Chỉ số sản xuất công nghiệp tháng 11 tăng 18,5%, tính chung 11 tháng tăng 13%. Chỉ số giá tiêu dùng bình quân 11 tháng tăng khoảng 4,4 đến 4,5%, trong ngưỡng Quốc hội giao. Chính phủ nhận định việc đạt mục tiêu tăng trưởng hai con số đang chịu áp lực lớn.",
+      "spoken": "Thủ tướng Lê Minh Hưng ký Nghị quyết bốn trăm mười tám, về phiên họp Chính phủ thường kỳ tháng mười một. Chỉ số sản xuất công nghiệp tháng mười một tăng mười tám phẩy năm phần trăm, tính chung mười một tháng tăng mười ba phần trăm. Chỉ số giá tiêu dùng bình quân mười một tháng tăng khoảng bốn phẩy bốn đến bốn phẩy năm phần trăm, trong ngưỡng Quốc hội giao. Chính phủ nhận định việc đạt mục tiêu tăng trưởng hai con số, đang chịu áp lực lớn.",
+      "sources": [
+        {
+          "name": "VTV",
+          "url": "https://vtv.vn/phan-dau-giai-ngan-100-ke-hoach-von-dau-tu-cong-10026120720440346.htm"
+        },
+        {
+          "name": "Báo Tin tức (TTXVN)",
+          "url": "https://baotintuc.vn/tang-toc-thang-cuoi-nam-giu-muc-tieu-tang-truong-hai-con-so-post1407631.html"
+        }
+      ]
+    },
+    {
+      "tag": "LÃI SUẤT",
+      "title": "Lãi suất 12 tháng: 5,4% tại quầy, tới 7% trực tuyến",
+      "bullets": [
+        "Quầy BIDV, Vietcombank, VietinBank: 5,4%/năm (12 tháng)",
+        "Trực tuyến: một số ngân hàng 7%/năm (12 tháng)",
+        "VPBank 7,1%/năm (18 tháng); vay mua nhà từ 5,8%",
+        "Giá USD tại ngân hàng vẫn trên 26.000 đồng"
+      ],
+      "script": "Tại quầy, ba ngân hàng lớn niêm yết lãi suất kỳ hạn 12 tháng ở mức 5,4% một năm. Với tiền gửi trực tuyến, một số ngân hàng áp dụng mức 7% một năm cho kỳ hạn 12 tháng. Mức cao nhất trong nhóm ngân hàng lớn là 7,1% một năm, cho kỳ hạn 18 tháng. Lãi suất vay mua nhà được chào từ 5,8% một năm. Giá đô la tại các ngân hàng vẫn trên 26.000 đồng.",
+      "spoken": "Tại quầy, ba ngân hàng lớn niêm yết lãi suất kỳ hạn mười hai tháng, ở mức năm phẩy bốn phần trăm một năm. Với tiền gửi trực tuyến, một số ngân hàng áp dụng mức bảy phần trăm một năm, cho kỳ hạn mười hai tháng. Mức cao nhất trong nhóm ngân hàng lớn là bảy phẩy một phần trăm một năm, cho kỳ hạn mười tám tháng. Lãi suất vay mua nhà được chào từ năm phẩy tám phần trăm một năm. Giá đô la tại các ngân hàng vẫn trên hai mươi sáu nghìn đồng.",
+      "sources": [
+        {
+          "name": "Index.vn (lãi suất 07/12)",
+          "url": "https://index.vn/tin-tuc/lai-suat-ngay-hom-nay-7-12-2026-tien-gui-uu-dai-len-9-1-vay-mua-nha-tu-5-8"
+        },
+        {
+          "name": "Giadinhmoi.vn",
+          "url": "https://giadinhmoi.vn/lai-suat-ngan-hang-hom-nay-7-12-2026-moi-va-chi-tiet-nhat-d101555.html"
+        },
+        {
+          "name": "Tạp chí Kinh tế - Tài chính",
+          "url": "https://tapchikinhtetaichinh.vn/lai-suat-ty-gia-hom-nay-tien-gui-12-thang-huong-lai-toi-9-1-usd-neo-cao-174756.html"
+        },
+        {
+          "name": "Index.vn (tỷ giá 07/12)",
+          "url": "https://index.vn/tin-tuc/ty-gia-ngay-hom-nay-7-12-2026-usd-ngan-hang-ha-nhiet-thi-truong-chiu-suc-ep-tu-dien-bien-quoc-te"
+        }
+      ]
+    },
+    {
+      "tag": "BẤT ĐỘNG SẢN",
+      "title": "Biệt thự giảm giá vẫn khó bán, Hà Nội siết dự án chậm",
+      "bullets": [
+        "TP.HCM: biệt thự giảm giá vẫn khó tìm người mua",
+        "Lãi vay và dòng tiền yếu, thị trường thứ cấp chậm",
+        "Hà Nội đặt hạn xử lý dự án chậm triển khai",
+        "Cổ phiếu bất động sản chịu áp lực bán ngày 7/12"
+      ],
+      "script": "Nhiều biệt thự ở Thành phố Hồ Chí Minh giảm giá từ vài tỷ đến hàng chục tỷ đồng nhưng vẫn khó bán. Áp lực lãi vay và dòng tiền yếu khiến thị trường thứ cấp phục hồi chậm. Hà Nội đặt hạn xử lý các dự án chậm triển khai. Trên sàn chứng khoán, nhóm cổ phiếu bất động sản chịu áp lực bán trong phiên ngày 7 tháng 12.",
+      "spoken": "Nhiều biệt thự ở Thành phố Hồ Chí Minh giảm giá, từ vài tỷ đến hàng chục tỷ đồng, nhưng vẫn khó bán. Áp lực lãi suất vay và dòng tiền yếu khiến thị trường thứ cấp phục hồi chậm. Hà Nội đặt hạn xử lý các dự án chậm triển khai. Trên sàn chứng khoán, nhóm cổ phiếu bất động sản chịu áp lực bán, trong phiên ngày mùng bảy tháng mười hai.",
+      "sources": [
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/cuoi-nam-dong-tien-chay-vao-phan-khuc-bat-dong-san-nao-post1900930.tpo"
+        },
+        {
+          "name": "Vietstock (qua Investing.com)",
+          "url": "https://vn.investing.com/news/stock-market-news/nhip-dap-thi-truong-0712-ap-luc-ban-o-tru-bat-dong-san-tiep-tuc-tang-dong-tien-giao-dich-thoa-thuan-tang-manh-2780353"
+        }
+      ]
+    },
+    {
+      "tag": "ĐẦU TƯ CÔNG",
+      "title": "Giải ngân đầu tư công hết tháng 11 đạt 83,5% kế hoạch",
+      "bullets": [
+        "Giải ngân 809,39 nghìn tỷ đồng, bằng 83,5% kế hoạch",
+        "Vốn địa phương 91,8%, vốn trung ương 66,8%",
+        "Mục tiêu: giải ngân 100% kế hoạch năm 2026"
+      ],
+      "script": "Đến hết tháng 11, giải ngân vốn đầu tư công đạt 809,39 nghìn tỷ đồng, bằng 83,5% kế hoạch. Vốn ngân sách địa phương đạt 91,8% kế hoạch, còn vốn trung ương đạt 66,8%. Chính phủ yêu cầu phấn đấu giải ngân 100% kế hoạch năm 2026.",
+      "spoken": "Đến hết tháng mười một, giải ngân vốn đầu tư công đạt tám trăm linh chín phẩy ba mươi chín nghìn tỷ đồng, bằng tám mươi ba phẩy năm phần trăm kế hoạch. Vốn ngân sách địa phương đạt chín mươi mốt phẩy tám phần trăm kế hoạch, còn vốn trung ương đạt sáu mươi sáu phẩy tám phần trăm. Chính phủ yêu cầu phấn đấu giải ngân một trăm phần trăm kế hoạch năm hai nghìn không trăm hai mươi sáu.",
+      "sources": [
+        {
+          "name": "Báo Nhân dân (qua Vietnam.vn)",
+          "url": "https://www.vietnam.vn/hoan-thien-kich-ban-tang-truong-nam-2027-phan-dau-giai-ngan-100-ke-hoach-von-dau-tu-cong"
+        },
+        {
+          "name": "Vietnam.vn (Gỡ vướng giải ngân)",
+          "url": "https://www.vietnam.vn/go-vuong-giai-ngan-dau-tu-cong-chang-cuoi-nam"
+        }
+      ]
+    },
+    {
+      "tag": "THẾ GIỚI",
+      "title": "Fed họp từ ngày mai, thị trường kỳ vọng tăng lãi suất",
+      "bullets": [
+        "Fed họp hai ngày 8–9/12",
+        "Kỳ vọng tăng 0,25 điểm %, lên 4–4,25%",
+        "Việc làm phi nông nghiệp tháng 11 giảm 6.000",
+        "Lợi suất trái phiếu Mỹ 10 năm quanh 5%"
+      ],
+      "script": "Fed bắt đầu cuộc họp chính sách hai ngày từ ngày mai. Giới đầu tư gần như chắc chắn kỳ vọng Fed tăng lãi suất thêm 0,25 điểm phần trăm, lên mức 4 đến 4,25%. Số việc làm phi nông nghiệp của Mỹ tháng 11 giảm 6.000, tỷ lệ thất nghiệp ở mức 4%. Lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm đang quanh mức 5%.",
+      "spoken": "Phét bắt đầu cuộc họp chính sách hai ngày, từ ngày mai. Giới đầu tư gần như chắc chắn kỳ vọng Phét tăng lãi suất thêm không phẩy hai mươi lăm điểm phần trăm, lên mức bốn đến bốn phẩy hai mươi lăm phần trăm. Số việc làm phi nông nghiệp của Mỹ tháng mười một giảm sáu nghìn, tỷ lệ thất nghiệp ở mức bốn phần trăm. Lợi suất trái phiếu chính phủ Mỹ kỳ hạn mười năm hiện quanh mức năm phần trăm.",
+      "sources": [
+        {
+          "name": "Kalshi (số liệu BLS ngày 4/12)",
+          "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+        },
+        {
+          "name": "FXBrokerTrust",
+          "url": "https://www.fxbrokertrust.com/insights/fed-december-meeting-25bp-hike-certain-dot-plot-in-focus"
+        },
+        {
+          "name": "InvestingCube",
+          "url": "https://www.investingcube.com/finance-and-business/fed-interest-rate-decision-what-to-expect-dec-9/"
+        }
+      ]
+    },
+    {
+      "tag": "MỸ",
+      "title": "Thuế Mỹ: Mục 301 vững pháp lý hơn, Úc chỉ trích",
+      "bullets": [
+        "Thuế Mục 301 với 14 đối tác: cơ sở pháp lý vững hơn",
+        "Tòa án Tối cao đã bác bỏ thuế khẩn cấp trước đó",
+        "Ông Trump: thuế 100–300% nếu không xây nhà máy ở Mỹ",
+        "Bộ trưởng Thương mại Úc: cử tri Mỹ bác bỏ thuế quan"
+      ],
+      "script": "Thuế mới theo Mục 301 với 14 đối tác dựa trên cơ sở pháp lý vững hơn. Trước đó, Tòa án Tối cao Mỹ đã bác bỏ các loại thuế khẩn cấp. Tổng thống Trump nhắc lại cảnh báo mức thuế từ 100 đến 300% với công ty không xây nhà máy tại Mỹ. Bộ trưởng Thương mại Úc cho rằng cử tri Mỹ đã bác bỏ thuế quan trong bầu cử giữa kỳ.",
+      "spoken": "Thuế mới theo Mục ba trăm linh một với mười bốn đối tác, dựa trên cơ sở pháp lý vững hơn. Trước đó, Tòa án Tối cao Mỹ đã bác bỏ các loại thuế khẩn cấp. Tổng thống Trăm nhắc lại cảnh báo mức thuế, từ một trăm đến ba trăm phần trăm, với công ty không xây nhà máy tại Mỹ. Bộ trưởng Thương mại Úc cho rằng cử tri Mỹ đã bác bỏ thuế quan, trong bầu cử giữa kỳ.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-just-targeted-14-trading-163607959.html"
+        },
+        {
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/06/donald-trump-tariffs/7081796595714/"
+        },
+        {
+          "name": "Yahoo News (Politico)",
+          "url": "https://yahoo.com/news/politics/articles/americans-rebuked-donald-trump-tariffs-121105410.html"
+        }
+      ]
+    },
+    {
+      "tag": "TRUNG QUỐC",
+      "title": "Trung Quốc: xuất khẩu tháng 11 dự báo tăng mạnh",
+      "bullets": [
+        "Xuất khẩu tháng 11 dự báo tăng 30,5% so với cùng kỳ",
+        "Tháng 10: xuất khẩu tăng 35,2%",
+        "Thặng dư thương mại tháng 11 dự báo 122 tỷ USD",
+        "Điều kiện sản xuất suy yếu hai tháng liên tiếp"
+      ],
+      "script": "Theo khảo sát của 29 nhà kinh tế, xuất khẩu của Trung Quốc tháng 11 có thể tăng 30,5% so với cùng kỳ. Mức này chậm hơn tháng 10, khi xuất khẩu tăng 35,2%. Thặng dư thương mại tháng 11 dự báo đạt 122 tỷ đô la Mỹ. Nhu cầu phần cứng trí tuệ nhân tạo hỗ trợ xuất khẩu, nhưng điều kiện sản xuất suy yếu hai tháng liên tiếp.",
+      "spoken": "Theo khảo sát của hai mươi chín nhà kinh tế, xuất khẩu của Trung Quốc tháng mười một có thể tăng ba mươi phẩy năm phần trăm so với cùng kỳ. Mức này chậm hơn tháng mười, khi xuất khẩu tăng ba mươi lăm phẩy hai phần trăm. Thặng dư thương mại tháng mười một, dự báo đạt một trăm hai mươi hai tỷ đô la Mỹ. Nhu cầu phần cứng trí tuệ nhân tạo hỗ trợ xuất khẩu, nhưng điều kiện sản xuất suy yếu hai tháng liên tiếp.",
+      "sources": [
+        {
+          "name": "Reuters (qua KELO)",
+          "url": "https://kelo.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/"
+        },
+        {
+          "name": "Reuters (qua Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll-5070027"
+        }
+      ]
+    },
+    {
+      "tag": "NGA – UKRAINE",
+      "title": "Nga – Ukraine: tấn công ban đêm, chưa có đàm phán mới",
+      "bullets": [
+        "Phía Ukraine: phòng không bắn hạ 88 UAV của Nga trong đêm",
+        "Izium: không kích làm hai người thiệt mạng, ba người bị thương",
+        "Ông Zelensky kêu gọi Mỹ thay đổi cách tiếp cận",
+        "Văn phòng ông Putin: chưa có vòng đàm phán mới trước cuối năm"
+      ],
+      "script": "Phía Ukraine cho biết phòng không bắn hạ 88 máy bay không người lái của Nga trong đêm. Tại thành phố Izium, một vụ không kích làm hai phụ nữ thiệt mạng và ba người bị thương. Tổng thống Zelensky kêu gọi Mỹ thay đổi cách tiếp cận và tăng trừng phạt Nga. Văn phòng ông Putin cho biết sẽ không có vòng đàm phán mới về Ukraine trước cuối năm.",
+      "spoken": "Phía U crai na cho biết phòng không bắn hạ tám mươi tám máy bay không người lái của Nga trong đêm. Tại thành phố I di um, một vụ không kích làm hai phụ nữ thiệt mạng, và ba người bị thương. Tổng thống Dê len xki kêu gọi Mỹ thay đổi cách tiếp cận, và tăng trừng phạt Nga. Văn phòng ông Pu tin cho biết sẽ không có vòng đàm phán mới về U crai na, trước cuối năm.",
+      "sources": [
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato"
+        },
+        {
+          "name": "Just Security",
+          "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/"
+        },
+        {
+          "name": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/war-in-ukraine"
+        }
+      ]
+    },
+    {
+      "tag": "TRUNG ĐÔNG",
+      "title": "Israel: ông Eisenkot lập chính phủ, căng thẳng khu vực",
+      "bullets": [
+        "Ông Eisenkot thông báo lập chính phủ để thay ông Netanyahu",
+        "Bỏ phiếu tín nhiệm dự kiến trong vòng một tuần",
+        "Ả Rập Xê Út xác nhận tòa nhà ở Riyadh bị tấn công",
+        "Mỹ vô hiệu hóa tàu chở dầu cố vượt phong tỏa Iran"
+      ],
+      "script": "Ông Gadi Eisenkot, thủ lĩnh đối lập Israel, thông báo đã lập chính phủ để thay Thủ tướng Netanyahu. Cuộc bỏ phiếu tín nhiệm dự kiến diễn ra trong vòng một tuần. Ả Rập Xê Út xác nhận tòa nhà chọc trời ở Riyadh bị tấn công, được cho là do lực lượng Houthi thực hiện. Mỹ cho biết đã vô hiệu hóa một tàu chở dầu cố vượt lệnh phong tỏa Iran.",
+      "spoken": "Ông Ga đi Ai xen cót, thủ lĩnh đối lập I xra en, thông báo đã lập chính phủ để thay Thủ tướng Nê ta ni a hu. Cuộc bỏ phiếu tín nhiệm dự kiến diễn ra trong vòng một tuần. Ả Rập Xê Út xác nhận tòa nhà chọc trời ở Ri át bị tấn công, được cho là do lực lượng Hu thi thực hiện. Mỹ cho biết đã vô hiệu hóa một tàu chở dầu, cố vượt lệnh phong tỏa I ran.",
+      "sources": [
+        {
+          "name": "AP (qua Arab News)",
+          "url": "https://www.arabnews.com/middle-east/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval-3015508"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-7-2026/"
+        },
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-178"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-houthis-strike-riyadh-tower-as-regional-tensions-rise-2-1.500773622"
+        }
+      ]
+    },
+    {
+      "tag": "VIỆT NAM",
+      "title": "Đàm phán thương mại Việt – Mỹ: kỳ vọng xong giữa tháng 12",
+      "bullets": [
+        "Thủ tướng: cơ bản kết thúc đàm phán hiệp định thương mại đối ứng",
+        "Dragon Capital: có thể hoàn tất giữa tháng 12",
+        "Việt Nam muốn thuế về mức trung bình châu Á"
+      ],
+      "script": "Cuối tháng 11, Thủ tướng cho biết Việt Nam và Mỹ đã cơ bản kết thúc đàm phán hiệp định thương mại đối ứng. Một công ty quản lý quỹ dự báo đàm phán có thể hoàn tất vào giữa tháng 12. Việt Nam muốn đưa mức thuế hàng vào Mỹ về mức trung bình châu Á.",
+      "spoken": "Cuối tháng mười một, Thủ tướng cho biết Việt Nam và Mỹ đã cơ bản hoàn tất việc đàm phán hiệp định thương mại đối ứng. Một công ty quản lý quỹ nhận định đàm phán có thể hoàn tất vào giữa tháng mười hai. Việt Nam muốn đưa mức thuế hàng vào Mỹ về mức trung bình châu Á.",
+      "sources": [
+        {
+          "name": "Dân trí (27/11)",
+          "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-viet-nam-co-ban-ket-thuc-dam-phan-thue-doi-ung-voi-my-20261127105029680.htm"
+        },
+        {
+          "name": "Investing.com (Dragon Capital)",
+          "url": "https://vn.investing.com/news/economy-news/dam-phan-thuong-mai-vietmy-co-the-hoan-tat-vao-giua-thang-12-theo-dragon-capital-2776035"
+        },
+        {
+          "name": "Dân trí (29/11)",
+          "url": "https://dantri.com.vn/kinh-doanh/viet-nam-muon-dua-thue-hang-hoa-vao-my-ve-muc-trung-binh-chau-a-20261129105706586.htm"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "script": "Đó là những tin chính trong bản tin tối nay. Xin quý vị đăng ký kênh và bật thông báo để không bỏ lỡ bản tin tiếp theo. Hẹn gặp lại quý vị vào sáng mai.",
+    "spoken": "Đó là những tin chính trong bản tin tối nay. Xin quý vị đăng ký kênh và bật thông báo, để không bỏ lỡ bản tin tiếp theo. Hẹn gặp lại quý vị vào sáng mai."
+  },
+  "thumb": {
+    "line1": "FED HỌP MAI",
+    "line2": "GIẢI NGÂN 83,5%",
+    "sub": "Lãi suất · Fed · Đầu tư công · Thuế Mỹ"
+  }
+}
